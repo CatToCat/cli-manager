@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T05:41:42Z",
+  "checkedAt": "2026-12-14T11:56:12Z",
   "tools": [
     {
       "id": "gh",
@@ -9,7 +9,7 @@
         "windows-x64": "2.96.0",
         "macos-arm64": "2.96.0"
       },
-      "latestVersion": "2.106.1",
+      "latestVersion": "2.107.0",
       "updateAvailable": true,
       "officialUrl": "https://cli.github.com/",
       "platforms": [
@@ -25,7 +25,7 @@
         "windows-x64": "4.22.18",
         "macos-arm64": "4.22.18"
       },
-      "latestVersion": "5.0.1",
+      "latestVersion": "5.0.4",
       "updateAvailable": true,
       "officialUrl": "https://docs.openshift.com/container-platform/latest/cli_reference/openshift_cli/getting-started-cli.html",
       "platforms": [
@@ -41,8 +41,8 @@
         "windows-x64": "0.7.0",
         "macos-arm64": "0.7.0"
       },
-      "latestVersion": "0.7.0",
-      "updateAvailable": false,
+      "latestVersion": "0.8.0",
+      "updateAvailable": true,
       "officialUrl": "https://github.com/elastic/cli",
       "platforms": [
         "windows-x64",
@@ -57,7 +57,7 @@
         "windows-x64": "55.0.0",
         "macos-arm64": "55.0.0"
       },
-      "latestVersion": "68.6.0",
+      "latestVersion": "69.1.0",
       "updateAvailable": true,
       "officialUrl": "https://vercel.com/docs/cli",
       "platforms": [
@@ -73,7 +73,7 @@
         "windows-x64": "4.169.1",
         "macos-arm64": "4.169.1"
       },
-      "latestVersion": "4.171.0",
+      "latestVersion": "4.173.1",
       "updateAvailable": true,
       "officialUrl": "https://developers.cloudflare.com/workers/wrangler/",
       "platforms": [
@@ -89,7 +89,7 @@
         "windows-x64": "3.1.125.1",
         "macos-arm64": "3.1.125.1"
       },
-      "latestVersion": "3.1.216.1",
+      "latestVersion": "3.1.220.1",
       "updateAvailable": true,
       "officialUrl": "https://cloud.tencent.com/document/product/440/6176",
       "platforms": [
@@ -105,7 +105,7 @@
         "windows-x64": "2.42.7",
         "macos-arm64": "2.42.7"
       },
-      "latestVersion": "2.43.3",
+      "latestVersion": "2.43.7",
       "updateAvailable": true,
       "officialUrl": "https://aws.amazon.com/cli/",
       "platforms": [
